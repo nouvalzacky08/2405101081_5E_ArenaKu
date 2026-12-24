@@ -1,11 +1,11 @@
-# Pengumpulan UTS Pemrograman Web Dasar
+# Pengumpulan UAS Pemrograman Web Dasar
 
 ## Identitas Mahasiswa
 
 - Nama: Muhammad Nouval Zacky
 - NIM: 2405101081
 - Kelas: 5E
-- Program Studi: [ISI PROGRAM STUDI]
+- Program Studi: TEKNIK INFORMATIKA
 - Mata Kuliah: Pemrograman Web Dasar
 - Tahun Akademik: 2026/2027
 
